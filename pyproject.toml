@@ -2,12 +2,8 @@
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
-[tool.hatch.version]
-path = "src/signoz_mcp_server/__init__.py"
-pattern = "__version__ = ['\"](?P<version>[^'\"]*)['\"]"
-
 [project]
-name = "signoz-mcp-server"
+name = "iflow-mcp_signoz-mcp-server"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -28,7 +24,7 @@ dependencies = [
 ]
 
 [project.scripts]
-signoz-mcp-server = "src.signoz_mcp_server.mcp_server:main"
+iflow-mcp_signoz-mcp-server = "src.signoz_mcp_server.mcp_server:main"
 
 [project.optional-dependencies]
 prod = [
